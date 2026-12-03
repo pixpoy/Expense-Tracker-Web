@@ -10,7 +10,7 @@ import {
   Title,
   PointElement,
   LineElement,
-  RadialLinearScale,
+ 
   Filler
 } from 'chart.js';
 import { Pie, Bar, Line, Doughnut } from 'react-chartjs-2';
@@ -28,7 +28,7 @@ ChartJS.register(
   Title, 
   PointElement, 
   LineElement,
-  RadialLinearScale,
+ 
   Filler
 );
 
