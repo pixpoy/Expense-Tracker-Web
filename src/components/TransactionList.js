@@ -127,7 +127,7 @@ const TransactionList = () => {
         // If container isn't found, use a default fixed height
         setListHeight('500px');
       }
-    };
+    }; ,[initialFormState]
 
     // Initial calculation
     calculateHeight();
