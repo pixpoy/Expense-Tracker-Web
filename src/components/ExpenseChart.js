@@ -13,7 +13,7 @@ import {
   RadialLinearScale,
   Filler
 } from 'chart.js';
-import { Pie, Bar, Line, Doughnut, PolarArea } from 'react-chartjs-2';
+import { Pie, Bar, Line, Doughnut } from 'react-chartjs-2';
 import { useExpenseContext } from '../contexts/ExpenseContext';
 import { formatCurrency } from '../utils/formatUtils';
 
