@@ -115,7 +115,7 @@ const TransactionList = () => {
     const calculateHeight = () => {
       const exportImportContainer = document.getElementById('export-import-container');
       if (exportImportContainer) {
-        const viewportHeight = window.innerHeight;
+        
         const containerRect = exportImportContainer.getBoundingClientRect();
         const containerTop = containerRect.top;
         
