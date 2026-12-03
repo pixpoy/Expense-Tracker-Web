@@ -28,7 +28,7 @@ const TransactionForm = ({ editTransaction = null, onClose }) => {
     } else {
       setFormData(initialFormState);
     }
-  }, [editTransaction]);
+  }, [editTransaction, initialFormState]);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
